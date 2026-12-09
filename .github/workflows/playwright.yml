@@ -30,3 +30,12 @@ jobs:
 
       - name: Run Cucumber tests
         run: npm test
+
+      - name: Generate authentication state
+        run: npm run auth
+
+        env:
+          BASE_URL: ${{ secrets.BASE_URL }}
+          QA_USERNAME: ${{ secrets.QA_USERNAME }}
+          QA_PASSWORD: ${{ secrets.QA_PASSWORD }}
+          HEADLESS: 'true'
