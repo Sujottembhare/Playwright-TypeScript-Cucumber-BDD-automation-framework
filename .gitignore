@@ -1,0 +1,22 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Authentication data
+storageState.json
+**/storageState.json
+
+# Test reports and generated files
+reports/
+traces/
+test-results/
+playwright-report/
+coverage/
+
+# VS Code local settings
+.vscode/
